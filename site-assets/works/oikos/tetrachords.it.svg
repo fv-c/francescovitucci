@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="330" viewBox="0 0 1152 330" font-family="Arial, Helvetica, sans-serif">
+<rect width="1152" height="330" fill="#fff"/>
+<circle cx="330" cy="140" r="92" fill="none" stroke="#dce4e8" stroke-width="1.5"/>
+<circle cx="330.00" cy="48.00" r="5" fill="#dce4e8"/>
+<text x="330.00" y="23.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Do</text>
+<circle cx="376.00" cy="60.33" r="5" fill="#dce4e8"/>
+<text x="391.00" y="39.34" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Do♯</text>
+<circle cx="409.67" cy="94.00" r="5" fill="#dce4e8"/>
+<text x="435.66" y="84.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Re</text>
+<circle cx="422.00" cy="140.00" r="11" fill="#007f87"/>
+<text x="452.00" y="145.00" font-size="13" fill="#172633" text-anchor="middle" font-weight="bold" font-style="normal">Re♯</text>
+<circle cx="409.67" cy="186.00" r="11" fill="#007f87"/>
+<text x="435.66" y="206.00" font-size="13" fill="#172633" text-anchor="middle" font-weight="bold" font-style="normal">Mi</text>
+<circle cx="376.00" cy="219.67" r="5" fill="#dce4e8"/>
+<text x="391.00" y="250.66" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Fa</text>
+<circle cx="330.00" cy="232.00" r="11" fill="#007f87" stroke="#172633" stroke-width="2.5"/>
+<text x="330.00" y="267.00" font-size="13" fill="#172633" text-anchor="middle" font-weight="bold" font-style="normal">Fa♯</text>
+<circle cx="284.00" cy="219.67" r="11" fill="#007f87" stroke="#172633" stroke-width="2.5"/>
+<text x="269.00" y="250.66" font-size="13" fill="#172633" text-anchor="middle" font-weight="bold" font-style="normal">Sol</text>
+<circle cx="250.33" cy="186.00" r="5" fill="#dce4e8"/>
+<text x="224.34" y="206.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Sol♯</text>
+<circle cx="238.00" cy="140.00" r="5" fill="#dce4e8"/>
+<text x="208.00" y="145.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">La</text>
+<circle cx="250.33" cy="94.00" r="5" fill="#dce4e8"/>
+<text x="224.34" y="84.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Si♭</text>
+<circle cx="284.00" cy="60.33" r="5" fill="#dce4e8"/>
+<text x="269.00" y="39.34" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Si</text>
+<text x="330.00" y="298.00" font-size="14" fill="#007f87" text-anchor="middle" font-weight="bold" font-style="normal">H0 · Re♯ Mi Fa♯ Sol</text>
+<circle cx="822" cy="140" r="92" fill="none" stroke="#dce4e8" stroke-width="1.5"/>
+<circle cx="822.00" cy="48.00" r="5" fill="#dce4e8"/>
+<text x="822.00" y="23.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Do</text>
+<circle cx="868.00" cy="60.33" r="5" fill="#dce4e8"/>
+<text x="883.00" y="39.34" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Do♯</text>
+<circle cx="901.67" cy="94.00" r="5" fill="#dce4e8"/>
+<text x="927.66" y="84.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Re</text>
+<circle cx="914.00" cy="140.00" r="5" fill="#dce4e8"/>
+<text x="944.00" y="145.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Re♯</text>
+<circle cx="901.67" cy="186.00" r="5" fill="#dce4e8"/>
+<text x="927.66" y="206.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Mi</text>
+<circle cx="868.00" cy="219.67" r="5" fill="#dce4e8"/>
+<text x="883.00" y="250.66" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Fa</text>
+<circle cx="822.00" cy="232.00" r="11" fill="#ac5a2d" stroke="#172633" stroke-width="2.5"/>
+<text x="822.00" y="267.00" font-size="13" fill="#172633" text-anchor="middle" font-weight="bold" font-style="normal">Fa♯</text>
+<circle cx="776.00" cy="219.67" r="11" fill="#ac5a2d" stroke="#172633" stroke-width="2.5"/>
+<text x="761.00" y="250.66" font-size="13" fill="#172633" text-anchor="middle" font-weight="bold" font-style="normal">Sol</text>
+<circle cx="742.33" cy="186.00" r="5" fill="#dce4e8"/>
+<text x="716.34" y="206.00" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Sol♯</text>
+<circle cx="730.00" cy="140.00" r="11" fill="#ac5a2d"/>
+<text x="700.00" y="145.00" font-size="13" fill="#172633" text-anchor="middle" font-weight="bold" font-style="normal">La</text>
+<circle cx="742.33" cy="94.00" r="11" fill="#ac5a2d"/>
+<text x="716.34" y="84.00" font-size="13" fill="#172633" text-anchor="middle" font-weight="bold" font-style="normal">Si♭</text>
+<circle cx="776.00" cy="60.33" r="5" fill="#dce4e8"/>
+<text x="761.00" y="39.34" font-size="13" fill="#9aa7b2" text-anchor="middle" font-weight="normal" font-style="normal">Si</text>
+<text x="822.00" y="298.00" font-size="14" fill="#ac5a2d" text-anchor="middle" font-weight="bold" font-style="normal">H1 · Fa♯ Sol La Si♭</text>
+<line x1="486.00" y1="140.00" x2="658.00" y2="140.00" stroke="#526373" stroke-width="1.5"/>
+<polygon points="668,140 656,134 656,146" fill="#526373"/>
+<text x="576.00" y="128.00" font-size="14" fill="#526373" text-anchor="middle" font-weight="normal" font-style="normal">+3 semitoni</text>
+<circle cx="530" cy="190" r="9" fill="#fff" stroke="#172633" stroke-width="2.5"/>
+<text x="546.00" y="195.00" font-size="13" fill="#526373" text-anchor="start" font-weight="normal" font-style="normal">comuni ai due campi</text>
+</svg>
